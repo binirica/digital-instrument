@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Digital Instrument!</title>
+	<style>
+		* {
+			margin: 0;
+			padding: 0;
+			box-sizing: border-box;
+		}
+		#handshake {
+			position: fixed;
+			top: 0;
+			left: 0;
+			right: 0;
+			bottom: 0;
+			background-color: black;
+			letter-spacing: 1em;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			text-align: center;
+			font-family: sans-serif;
+			cursor: pointer;
+			z-index: 99999;
+		}
+		.container {
+			height: 100vh;
+			display: grid;
+			grid-template-columns: repeat(10, 1fr);
+		}
+		button {
+			border: unset;
+			background-color: unset;
+			border-radius: 50px 20px;
+			transition: 1.5s;
+		}
+		button:hover {
+			background-color: black;
+			transition: 0s;
+		}
+	</style>
+	
+	<script src="https://unpkg.com/tone"></script>
+</head>
+<body>
+	
+	<div id="handshake">
+	</div>
+	
+	<div class="container">
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+		<button class="playButton"></button>
+	</div>
+
+	<script>
+		// wait until the user clicks on the screen before showing content
+		let handshake = document.querySelector("#handshake");
+		handshake.addEventListener('click', function() {
+			Tone.start();
+			handshake.style.display = 'none';
+		});
+
+		// create a synth using tone.js
+		let synth = new Tone.Synth().toDestination();
+
+		// target all buttons
+		let buttons = document.querySelectorAll('.playButton');
+
+		// the note we’re going to start from
+		let currentNote = 100;
+
+		// do something to all the buttons
+		buttons.forEach(function(button) {
+
+			let storedNote = currentNote;
+
+			button.addEventListener('mouseenter', function() {
+				const newWidth = Math.floor(Math.random() * 50) + 5; 
+    			const newHeight = Math.floor(Math.random() * 150) + 50;
+				const randomValue = Math.floor(Math.random() * 50); 
+  				button.style.borderRadius = `${randomValue}px`;
+				button.style.width = newWidth + 'px';
+    			button.style.height = newHeight + 'px';
+				button.style.backgroundColor = `hsl(${Math.random()*360}deg, 100%, 50%)`;
+				button.style.opacity = Math.random();
+				button.style.transform = `rotate(${Math.random()*1000-500}deg)`;
+
+				synth.triggerAttackRelease(storedNote, "24n");
+			});
+
+			currentNote = Math.floor(Math.random()*500) + 1;
+		})
+	</script>
+</body>
+</html>
